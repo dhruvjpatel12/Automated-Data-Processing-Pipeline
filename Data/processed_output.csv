@@ -1,0 +1,11 @@
+order_id,customer_name,product,quantity,unit_price,order_date,region,status,total_value,order_month,value_category
+1001,Dhruv Patel,Laptop,2,45000.0,2024-01-15,South,completed,90000.0,January 2024,High
+1002,Raj Sharma,Mouse,1,350.0,2024-01-16,North,completed,350.0,January 2024,Low
+1004,Unknown Customer,Monitor,3,12000.0,2024-01-18,South,completed,36000.0,January 2024,Medium
+1006,Rohan Mehta,Headphones,2,2500.0,2024-01-20,North,completed,5000.0,January 2024,Medium
+1007,Sita Devi,Mouse,5,350.0,2024-01-21,West,completed,1750.0,January 2024,Low
+1009,Amit Joshi,Monitor,2,12000.0,2024-01-23,South,completed,24000.0,January 2024,Medium
+1011,Vijay Nair,Headphones,1,2500.0,2024-02-01,East,completed,2500.0,February 2024,Low
+1012,Meera Shah,Mouse,3,350.0,2024-02-02,West,completed,1050.0,February 2024,Low
+1013,Arjun Rao,Keyboard,2,1200.0,2024-02-03,South,completed,2400.0,February 2024,Low
+1015,Suresh Kumar,Laptop,3,45000.0,2024-02-05,East,completed,135000.0,February 2024,High

@@ -1,0 +1,16 @@
+order_id,customer_name,product,quantity,unit_price,order_date,region,status
+1001,Dhruv Patel,Laptop,2,45000,2024-01-15,South,completed
+1002,Raj Sharma,Mouse,,350,2024-01-16,North,completed
+1003,Ananya Singh,Keyboard,1,1200,2024-01-17,West,pending
+1004,,Monitor,3,12000,2024-01-18,South,completed
+1005,Priya Reddy,Laptop,1,45000,2024-01-19,East,cancelled
+1006,Rohan Mehta,Headphones,2,2500,2024-01-20,North,completed
+1007,Sita Devi,Mouse,5,350,2024-01-21,West,completed
+1008,Kiran Kumar,Keyboard,0,1200,2024-01-22,East,pending
+1009,Amit Joshi,Monitor,2,12000,2024-01-23,South,completed
+1010,Neha Gupta,Laptop,1,45000,2024-01-24,North,pending
+1011,Vijay Nair,Headphones,,2500,2024-02-01,East,completed
+1012,Meera Shah,Mouse,3,350,2024-02-02,West,completed
+1013,Arjun Rao,Keyboard,2,1200,2024-02-03,South,completed
+1014,Divya Pillai,Monitor,1,12000,2024-02-04,North,cancelled
+1015,Suresh Kumar,Laptop,3,45000,2024-02-05,East,completed
